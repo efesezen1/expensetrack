@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "date": "2026-01-15T10:00:00",
+        "type": "income",
+        "category": "Salary",
+        "amount": 5000.0,
+        "note": "January paycheck"
+    },
+    {
+        "id": 2,
+        "date": "2026-01-20T12:00:00",
+        "type": "expense",
+        "category": "Food",
+        "amount": 300.0,
+        "note": "Groceries"
+    },
+    {
+        "id": 3,
+        "date": "2026-02-05T09:00:00",
+        "type": "income",
+        "category": "Freelance",
+        "amount": 1500.0,
+        "note": "Project bonus"
+    },
+    {
+        "id": 4,
+        "date": "2026-02-10T15:00:00",
+        "type": "expense",
+        "category": "Transport",
+        "amount": 100.0,
+        "note": "Gas"
+    },
+    {
+        "id": 5,
+        "date": "2026-03-02T13:00:00",
+        "type": "expense",
+        "category": "Food",
+        "amount": 50.0,
+        "note": "Dinner out"
+    },
+    {
+        "id": 6,
+        "date": "2026-03-15T18:00:00",
+        "type": "income",
+        "category": "Bonus",
+        "amount": 200.0,
+        "note": "Year-end bonus"
+    },
+    {
+        "id": 7,
+        "date": "2026-03-02T18:58:47.868237",
+        "category": "Food",
+        "amount": 3.0,
+        "note": "Burger King",
+        "type": "expense"
+    }
+]
